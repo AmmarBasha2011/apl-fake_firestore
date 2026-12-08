@@ -1,0 +1,20 @@
+{
+  "name": "fake_firestore",
+  "package": "fake-firestore",
+  "version": "1.0.0",
+  "title": "مكتبة fake_firestore — مكتبة fake_firestore للغة APL للغة APL",
+  "description": "مكتبة fake_firestore للغة APL. كلمات عربية للغة APL تلف حزمة fake_firestore.",
+  "entry": "fake_firestore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fake-firestore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fake_firestore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fake_firestore"
+}
